@@ -31,10 +31,7 @@ module.exports = grammar({
   ],
 
   rules: {
-    source_file: $ => seq(
-      any_amount_of($._definition),
-      optional("\0")
-    ),
+    source_file: $ => any_amount_of($._definition),
 
     _definition: $ => seq(
       $._statement,
